@@ -46,4 +46,11 @@ public class Combinaison {
         }
         return true;
     }
+    public static Combinaison tirer(Random hasard) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < 4; i++) {
+            sb.append(COULEURS.charAt(hasard.nextInt(COULEURS.length())));
+        }
+        return new Combinaison(sb.toString());
+    }
 }
