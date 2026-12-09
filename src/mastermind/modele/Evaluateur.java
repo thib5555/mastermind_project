@@ -9,8 +9,7 @@ package mastermind.modele;
  * @author elaia
  */
 public class Evaluateur {
-    private Evaluateur() {
-    }
+    
 
     public static Resultat evaluer(Combinaison secret, Combinaison proposition) {
         int bienPlaces = 0;
